@@ -1,0 +1,1456 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>成年人夜校_成年人再学习成长社区_兔子爱吃窝夜校品牌</title>
+<meta name="description" content="兔子爱吃窝是专注成年人夜校的原创视频品牌官网，为城市成年人提供下班后的成长课堂、经验分享与真实影像记录，打造值得信赖的内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23f4a259'/%3E%3Cpath d='M20 40c0-6 5-10 12-10s12 4 12 10' fill='none' stroke='%23fff8ee' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='26' cy='24' r='3' fill='%23fff8ee'/%3E%3Ccircle cx='38' cy='24' r='3' fill='%23fff8ee'/%3E%3C/svg%3E">
+<style>
+  :root{
+    --amber:#e8892d;
+    --amber-deep:#c96a14;
+    --amber-soft:#f4a259;
+    --cream:#fff8ee;
+    --cream-2:#fdeed9;
+    --ink:#3b2a1c;
+    --ink-2:#6b5544;
+    --line:#ecd9bf;
+    --card:#fffdf9;
+    --shadow:0 10px 30px rgba(120,80,30,.10);
+    --radius:18px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:16px;
+  }
+  img,svg{max-width:100%;display:block;}
+  a{color:inherit;text-decoration:none;}
+  button{font-family:inherit;cursor:pointer;}
+  .wrap{width:min(1180px,92%);margin:0 auto;}
+
+  /* ===== 吸顶区 ===== */
+  .sticky-top{
+    position:sticky;top:0;z-index:60;
+  }
+  .notice{
+    background:linear-gradient(90deg,var(--amber-deep),var(--amber));
+    color:#fff8ee;
+    font-size:13.5px;
+    padding:8px 0;
+  }
+  .notice .wrap{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+  .notice .tag{
+    background:rgba(255,255,255,.2);
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:999px;
+    padding:1px 10px;
+    font-size:12px;
+    letter-spacing:.5px;
+    white-space:nowrap;
+  }
+  .notice .items{display:flex;gap:18px;flex-wrap:wrap;}
+  .notice .items em{font-style:normal;opacity:.9;}
+
+  header.site-head{
+    background:rgba(255,248,238,.94);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .head-inner{
+    display:flex;align-items:center;gap:22px;
+    padding:14px 0;
+  }
+  .brand{display:flex;align-items:center;gap:10px;flex-shrink:0;}
+  .brand .logo{
+    width:42px;height:42px;border-radius:12px;
+    background:linear-gradient(140deg,var(--amber-soft),var(--amber-deep));
+    display:grid;place-items:center;color:#fff8ee;font-weight:700;font-size:18px;
+  }
+  .brand b{font-size:18px;letter-spacing:.5px;}
+  .brand small{display:block;font-size:11px;color:var(--ink-2);letter-spacing:1.5px;line-height:1;}
+  nav.main-nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;}
+  nav.main-nav a{
+    font-size:14.5px;padding:7px 12px;border-radius:999px;color:var(--ink-2);
+    transition:.25s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus-visible{background:var(--cream-2);color:var(--amber-deep);outline:none;}
+  .search-box{
+    display:flex;align-items:center;gap:6px;
+    border:1.5px solid var(--line);background:#fff;border-radius:999px;
+    padding:4px 6px 4px 14px;min-width:196px;
+  }
+  .search-box input{
+    border:0;outline:none;background:transparent;font-size:14px;width:100%;color:var(--ink);
+  }
+  .search-box button{
+    border:0;background:var(--amber);color:#fff;border-radius:999px;
+    padding:5px 13px;font-size:13px;
+  }
+  .search-tip{font-size:12px;color:var(--amber-deep);min-height:0;}
+  .burger{
+    display:none;border:1.5px solid var(--line);background:#fff;border-radius:10px;
+    padding:6px 10px;font-size:16px;
+  }
+
+  /* ===== 首屏 ===== */
+  .hero{padding:48px 0 30px;}
+  .hero-grid{
+    display:grid;grid-template-columns:6fr 4fr;gap:40px;align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(30px,4.4vw,50px);
+    line-height:1.22;margin:14px 0 16px;letter-spacing:.5px;
+  }
+  .hero h1 span{color:var(--amber-deep);}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    font-size:13px;color:var(--amber-deep);font-weight:600;
+    background:var(--cream-2);border-radius:999px;padding:5px 14px;
+  }
+  .lead{color:var(--ink-2);font-size:16px;margin:0 0 18px;}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0 26px;}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    border-radius:999px;padding:11px 22px;font-size:15px;border:1.5px solid transparent;
+    transition:.25s;
+  }
+  .btn-primary{background:var(--amber);color:#fff;box-shadow:0 8px 20px rgba(232,137,45,.32);}
+  .btn-primary:hover{background:var(--amber-deep);transform:translateY(-2px);}
+  .btn-ghost{border-color:var(--line);background:#fff;color:var(--ink);}
+  .btn-ghost:hover{border-color:var(--amber-soft);color:var(--amber-deep);}
+  .stats{
+    display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;
+    border-top:1px solid var(--line);padding-top:20px;
+  }
+  .stats b{display:block;font-size:26px;color:var(--amber-deep);line-height:1.2;}
+  .stats span{font-size:13px;color:var(--ink-2);}
+  .hero-art{
+    border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+    background:var(--cream-2);
+  }
+  .hero-art svg{width:100%;height:auto;aspect-ratio:4/5;}
+  .hero-caption{
+    font-size:12.5px;color:var(--ink-2);padding:10px 4px 0;
+  }
+
+  /* ===== 通用区块 ===== */
+  section{padding:44px 0;}
+  .sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:26px;}
+  .sec-head h2{
+    font-size:clamp(22px,2.8vw,30px);margin:0;letter-spacing:.5px;
+  }
+  .sec-head p{margin:6px 0 0;font-size:14.5px;color:var(--ink-2);}
+  .sec-head .kicker{
+    font-size:12px;letter-spacing:2px;color:var(--amber-deep);font-weight:600;
+    text-transform:uppercase;
+  }
+  .sec-head .line{flex:1;height:1px;background:var(--line);min-width:30px;}
+  .sec-head .more{font-size:14px;color:var(--amber-deep);}
+
+  .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;}
+  .grid-4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);overflow:hidden;
+    transition:transform .28s,box-shadow .28s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(120,80,30,.16);}
+  .card .thumb{aspect-ratio:16/9;overflow:hidden;}
+  .card .thumb svg{width:100%;height:100%;}
+  .card-body{padding:16px 18px 18px;}
+  .tagrow{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px;}
+  .tag{
+    font-size:11.5px;color:var(--amber-deep);background:var(--cream-2);
+    border-radius:999px;padding:2px 9px;
+  }
+  .card h3{font-size:17px;margin:0 0 8px;line-height:1.45;}
+  .card p.sum{font-size:13.5px;color:var(--ink-2);margin:0 0 12px;}
+  .meta{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--ink-2);flex-wrap:wrap;}
+  .meta .dot{width:3px;height:3px;border-radius:50%;background:var(--line);}
+  .acts{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
+  .acts button{
+    border:1.5px solid var(--line);background:#fff;border-radius:999px;
+    font-size:12.5px;padding:4px 12px;color:var(--ink-2);transition:.2s;
+  }
+  .acts button:hover{border-color:var(--amber-soft);color:var(--amber-deep);}
+  .acts button.on{background:var(--amber);border-color:var(--amber);color:#fff;}
+
+  /* 重点大图 + 文字列表 */
+  .focus-layout{display:grid;grid-template-columns:5fr 5fr;gap:30px;align-items:start;}
+  .focus-main .thumb{aspect-ratio:16/10;}
+  .focus-list{display:flex;flex-direction:column;gap:14px;}
+  .focus-item{
+    display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:start;
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;
+    transition:.25s;
+  }
+  .focus-item:hover{border-color:var(--amber-soft);}
+  .focus-item .no{
+    width:64px;height:64px;border-radius:12px;
+    display:grid;place-items:center;font-weight:700;font-size:20px;
+    background:var(--cream-2);color:var(--amber-deep);
+  }
+  .focus-item h3{font-size:15.5px;margin:0 0 4px;}
+  .focus-item p{font-size:13px;color:var(--ink-2);margin:0;}
+
+  /* 图文索引 - 杂志编排 */
+  .mag{
+    display:grid;grid-template-columns:1.1fr 1.6fr;gap:30px;
+    background:linear-gradient(150deg,#fffdf9,var(--cream-2));
+    border:1px solid var(--line);border-radius:24px;padding:30px;
+  }
+  .mag .cover{aspect-ratio:4/5;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);}
+  .mag .cover svg{width:100%;height:100%;}
+  .mag .mag-body h3{font-size:22px;margin:0 0 10px;}
+  .mag .mag-body p{font-size:14px;color:var(--ink-2);}
+  .mag-list{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-direction:column;gap:0;}
+  .mag-list li{
+    display:flex;justify-content:space-between;gap:16px;
+    padding:13px 0;border-top:1px dashed var(--line);font-size:14.5px;
+  }
+  .mag-list li span{color:var(--ink-2);font-size:12.5px;white-space:nowrap;}
+
+  /* 专题 */
+  .topic{
+    border:1px solid var(--line);border-radius:var(--radius);background:var(--card);
+    padding:22px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow);
+  }
+  .topic .status{
+    align-self:flex-start;font-size:11.5px;border-radius:999px;padding:2px 10px;
+    background:#eaf7ee;color:#2e7d4f;border:1px solid #cdebd7;
+  }
+  .topic .status.ing{background:#fff4e3;color:var(--amber-deep);border-color:#f6dbb4;}
+  .topic h3{margin:0;font-size:18px;}
+  .topic p{font-size:13.5px;color:var(--ink-2);margin:0;}
+  .topic ul{list-style:none;margin:4px 0 0;padding:0;}
+  .topic ul li{
+    font-size:13.5px;padding:8px 0 8px 18px;position:relative;color:var(--ink);
+    border-top:1px solid #f4e7d4;
+  }
+  .topic ul li::before{
+    content:"";position:absolute;left:0;top:15px;width:7px;height:7px;border-radius:2px;
+    background:var(--amber-soft);
+  }
+
+  /* 作者 */
+  .authors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;}
+  .author{
+    display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px;transition:.25s;
+  }
+  .author:hover{border-color:var(--amber-soft);box-shadow:var(--shadow);}
+  .avatar{
+    width:64px;height:64px;border-radius:50%;overflow:hidden;flex-shrink:0;
+  }
+  .avatar svg{width:100%;height:100%;}
+  .author h3{margin:0 0 2px;font-size:16.5px;}
+  .author .field{font-size:12.5px;color:var(--amber-deep);margin-bottom:6px;}
+  .author p{font-size:13px;color:var(--ink-2);margin:0 0 8px;}
+  .author .num{font-size:12.5px;color:var(--ink-2);display:flex;gap:14px;flex-wrap:wrap;}
+  .author .link{
+    display:inline-block;margin-top:8px;font-size:12.5px;color:var(--amber-deep);
+    border-bottom:1px dashed var(--amber-soft);
+  }
+
+  /* 评论 */
+  .comments{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;}
+  .comment{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+    display:flex;gap:12px;align-items:flex-start;
+  }
+  .comment .c-avatar{
+    width:40px;height:40px;border-radius:50%;flex-shrink:0;overflow:hidden;
+  }
+  .comment .c-avatar svg{width:100%;height:100%;}
+  .comment .c-body{font-size:13.5px;color:var(--ink);}
+  .comment .c-body b{font-size:13.5px;}
+  .comment .c-body span{display:block;font-size:11.5px;color:var(--ink-2);margin-top:4px;}
+
+  /* 数据榜单 */
+  .board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+  .board-col{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:20px;
+  }
+  .board-col h3{margin:0 0 12px;font-size:16.5px;display:flex;align-items:center;gap:8px;}
+  .board-col h3::before{content:"";width:8px;height:20px;border-radius:4px;background:var(--amber-soft);}
+  .board-col ol{list-style:none;margin:0;padding:0;}
+  .board-col ol li{
+    display:flex;justify-content:space-between;gap:10px;font-size:13.5px;
+    padding:9px 0;border-top:1px dashed var(--line);
+  }
+  .board-col ol li:first-child{border-top:0;}
+  .board-col ol li em{font-style:normal;color:var(--ink-2);font-size:12px;}
+
+  /* FAQ */
+  .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 22px;}
+  details{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;
+  }
+  details[open]{border-color:var(--amber-soft);}
+  summary{
+    cursor:pointer;font-size:14.5px;font-weight:600;list-style:none;display:flex;
+    justify-content:space-between;gap:12px;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--amber-deep);font-size:18px;font-weight:400;}
+  details[open] summary::after{content:"–";}
+  details p{font-size:13.5px;color:var(--ink-2);margin:10px 0 0;}
+
+  /* 企业动态 */
+  .news{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;}
+  .news li{
+    display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;
+    padding:16px 0;border-top:1px solid var(--line);align-items:start;
+  }
+  .news li:first-child{border-top:0;}
+  .news .date{font-size:13px;color:var(--amber-deep);font-weight:600;}
+  .news h3{font-size:15.5px;margin:0 0 4px;}
+  .news p{font-size:13px;color:var(--ink-2);margin:0;}
+
+  /* 合作墙 */
+  .partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;}
+  .partner{
+    border:1px solid var(--line);border-radius:14px;background:var(--card);
+    padding:20px 14px;text-align:center;font-size:14px;color:var(--ink-2);
+    transition:.25s;
+  }
+  .partner:hover{color:var(--amber-deep);border-color:var(--amber-soft);}
+  .partner b{display:block;font-size:16px;color:var(--ink);margin-bottom:4px;}
+
+  /* 联系/投稿 */
+  .contact{
+    display:grid;grid-template-columns:1.2fr 1fr;gap:26px;
+    background:linear-gradient(140deg,#fffdf9,var(--cream-2));
+    border:1px solid var(--line);border-radius:24px;padding:30px;
+  }
+  .contact h2{margin-top:0;}
+  .contact ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:12px;}
+  .contact ul li{font-size:14px;color:var(--ink-2);}
+  .contact ul li b{color:var(--ink);}
+  .contact-form{display:flex;flex-direction:column;gap:12px;}
+  .contact-form input,.contact-form textarea{
+    border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14px;
+    background:#fff;color:var(--ink);outline:none;font-family:inherit;
+  }
+  .contact-form input:focus,.contact-form textarea:focus{border-color:var(--amber-soft);}
+  .contact-form textarea{min-height:92px;resize:vertical;}
+
+  /* 页脚 */
+  footer{
+    background:#3b2a1c;color:#f0e2d0;margin-top:30px;padding:44px 0 26px;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:30px;}
+  .foot-grid h4{font-size:14px;margin:0 0 12px;color:#fff3e2;letter-spacing:1px;}
+  .foot-grid p,.foot-grid li{font-size:13px;color:#cdb8a2;line-height:1.8;}
+  .foot-grid ul{list-style:none;padding:0;margin:0;}
+  .foot-grid ul li{padding:3px 0;}
+  .foot-grid a:hover{color:var(--amber-soft);}
+  .foot-brand b{font-size:18px;color:#fff3e2;display:block;margin-bottom:8px;}
+  .foot-bottom{
+    border-top:1px solid rgba(240,226,208,.18);margin-top:30px;padding-top:18px;
+    display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;
+    font-size:12.5px;color:#b7a08a;
+  }
+
+  /* 回到顶部 & Toast */
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+    border:0;background:var(--amber);color:#fff;font-size:18px;box-shadow:0 8px 20px rgba(232,137,45,.4);
+    display:none;place-items:center;z-index:80;
+  }
+  #toTop.show{display:grid;}
+  #toast{
+    position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+    background:#3b2a1c;color:#fff8ee;padding:10px 20px;border-radius:999px;font-size:13.5px;
+    opacity:0;pointer-events:none;transition:.3s;z-index:90;max-width:90vw;text-align:center;
+  }
+  #toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(59,42,28,.55);z-index:100;
+    display:none;align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:var(--card);border-radius:20px;max-width:460px;width:100%;
+    padding:26px 24px;box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+  }
+  .modal h3{margin:0 0 10px;font-size:19px;}
+  .modal p{font-size:14px;color:var(--ink-2);margin:0 0 12px;}
+  .modal .close{
+    float:right;border:0;background:var(--cream-2);color:var(--ink);border-radius:50%;
+    width:30px;height:30px;font-size:16px;line-height:1;
+  }
+  .modal .share-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;}
+  .modal .share-row button{
+    border:1.5px solid var(--line);background:#fff;border-radius:999px;
+    padding:8px 18px;font-size:13.5px;color:var(--ink);
+  }
+  .modal .share-row button:hover{border-color:var(--amber-soft);color:var(--amber-deep);}
+
+  .search-feedback{
+    margin-top:14px;font-size:13.5px;color:var(--amber-deep);
+    background:var(--cream-2);border-radius:12px;padding:10px 14px;display:none;
+  }
+  .search-feedback.show{display:block;}
+
+  .reveal-on-scroll{opacity:0;transform:translateY(18px);transition:.7s;}
+  .reveal-on-scroll.in{opacity:1;transform:none;}
+
+  :focus-visible{outline:2px solid var(--amber-deep);outline-offset:2px;}
+
+  @media (max-width:980px){
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .board{grid-template-columns:1fr;}
+    .mag{grid-template-columns:1fr;}
+    .focus-layout{grid-template-columns:1fr;}
+    .hero-grid{grid-template-columns:1fr;gap:28px;}
+    .grid-3,.grid-4{grid-template-columns:repeat(2,minmax(0,1fr));}
+  }
+  @media (max-width:760px){
+    nav.main-nav{
+      display:none;position:absolute;left:0;right:0;top:100%;
+      background:var(--cream);border-bottom:1px solid var(--line);
+      flex-direction:column;padding:10px 4%;gap:2px;
+    }
+    nav.main-nav.open{display:flex;}
+    .burger{display:inline-block;margin-left:auto;}
+    header.site-head{position:relative;}
+    .head-inner{flex-wrap:wrap;gap:12px;}
+    .search-box{order:5;width:100%;min-width:0;}
+    .grid-2,.grid-3,.grid-4,.authors,.comments,.faq,.partners{grid-template-columns:1fr;}
+    .contact{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr 1fr 1fr;gap:8px;}
+    .notice .items{gap:10px;font-size:12.5px;}
+    .new-list li,.news li{grid-template-columns:1fr;}
+    .mag{padding:20px;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;}
+    html{scroll-behavior:auto;}
+    .reveal-on-scroll{opacity:1;transform:none;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-top">
+  <div class="notice">
+    <div class="wrap">
+      <span class="tag">最新更新</span>
+      <div class="items">
+        <span>《夜校第 48 期｜成年人如何重新开始学一门手艺》已上线</span>
+        <em>专题《下班后的两小时》新增 3 条内容</em>
+        <em>秋季课程报名通道开放</em>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <div class="brand">
+        <div class="logo">兔</div>
+        <div>
+          <b>兔子爱吃窝</b>
+          <small>ADULT NIGHT SCHOOL</small>
+        </div>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="主导航">
+        <a href="#about">关于品牌</a>
+        <a href="#videos">原创内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#authors">创作者</a>
+        <a href="#board">口碑榜</a>
+        <a href="#faq">帮助</a>
+        <a href="#contact">投稿</a>
+      </nav>
+      <form class="search-box" id="searchForm" role="search">
+        <input type="text" id="searchInput" placeholder="搜索夜校课程、创作者或专题" aria-label="站内搜索">
+        <button type="submit">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </header>
+</div>
+
+<main>
+  <!-- S2 品牌首屏 -->
+  <section class="hero" id="about">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">成年人夜校 · 官方品牌站</span>
+          <h1>成年人夜校，<span>把下班后的时间重新种下</span></h1>
+          <p class="lead">兔子爱吃窝是一家专注成年人再学习与城市成长记录的原创视频品牌，我们用镜头记录普通人下班后的课堂、手艺与生活，让每一次学习都被看见。</p>
+          <p>作为持续运营的成年人夜校品牌官网，我们围绕真实、温暖、专业的原创影像，搭建起一个面向成年学习者的内容生态：这里有系统课程、有创作者访谈，也有失败与重启的诚实记录。平台坚持正版高清内容，尊重每一位愿意重新开始的成年人。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#videos">观看原创内容</a>
+            <a class="btn btn-ghost" href="#topics">查看专题企划</a>
+            <a class="btn btn-ghost" href="#contact">投稿你的夜校故事</a>
+          </div>
+          <div class="stats">
+            <div><b>1,286</b><span>原创视频条目</span></div>
+            <div><b>48</b><span>期夜校专题</span></div>
+            <div><b>236</b><span>合作创作者</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="hero-art">
+            <svg viewBox="0 0 400 500" role="img" aria-label="夜晚教室里亮着灯的窗，窗边有书桌与台灯的城市夜景插画">
+              <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2c2038"/>
+                  <stop offset="1" stop-color="#5c3a2e"/>
+                </linearGradient>
+                <linearGradient id="windowLight" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#ffd79a"/>
+                  <stop offset="1" stop-color="#f4a259"/>
+                </linearGradient>
+              </defs>
+              <rect width="400" height="500" fill="url(#sky)"/>
+              <circle cx="320" cy="80" r="34" fill="#ffe9c2" opacity=".9"/>
+              <circle cx="308" cy="72" r="34" fill="#2c2038" opacity=".55"/>
+              <g fill="#3d2c3d" opacity=".85">
+                <rect x="20" y="150" width="70" height="240"/>
+                <rect x="100" y="110" width="58" height="280"/>
+                <rect x="170" y="180" width="46" height="210"/>
+                <rect x="330" y="140" width="54" height="250"/>
+              </g>
+              <g fill="#ffd79a" opacity=".7">
+                <rect x="32" y="170" width="10" height="12"/>
+                <rect x="60" y="200" width="10" height="12"/>
+                <rect x="112" y="140" width="10" height="12"/>
+                <rect x="132" y="180" width="10" height="12"/>
+                <rect x="342" y="170" width="10" height="12"/>
+                <rect x="362" y="220" width="10" height="12"/>
+              </g>
+              <rect x="228" y="150" width="150" height="200" rx="8" fill="url(#windowLight)"/>
+              <rect x="236" y="158" width="134" height="184" rx="4" fill="#fff3dd"/>
+              <g fill="#c96a14" opacity=".8">
+                <rect x="252" y="210" width="68" height="7" rx="3"/>
+                <rect x="252" y="228" width="96" height="7" rx="3"/>
+                <rect x="252" y="246" width="52" height="7" rx="3"/>
+              </g>
+              <g>
+                <path d="M270 300 l16 0 l-3 34 l-10 0 z" fill="#8a5a2b"/>
+                <circle cx="278" cy="292" r="14" fill="#e8892d"/>
+                <path d="M264 292 a14 14 0 0 0 28 0 z" fill="#fff3dd" opacity=".5"/>
+              </g>
+              <rect x="228" y="350" width="150" height="10" rx="4" fill="#4a3527"/>
+              <path d="M0 500 L0 420 Q200 380 400 428 L400 500 Z" fill="#241a22"/>
+              <g stroke="#f4a259" stroke-width="3" opacity=".5">
+                <path d="M120 470 l14 -18 l14 18"/>
+                <path d="M150 470 l14 -18 l14 18"/>
+              </g>
+            </svg>
+          </div>
+          <p class="hero-caption">夜校第 48 期主视觉 · 一间普通教室的夜晚</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S3 焦点内容 -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Focus</div>
+          <h2>成年人夜校原创内容精选</h2>
+          <p>每个条目都来自真实的夜校课堂与创作者的长期记录。</p>
+        </div>
+        <div class="line"></div>
+        <a class="more" href="#contact">我想投稿 →</a>
+      </div>
+
+      <div class="focus-layout">
+        <article class="card focus-main">
+          <div class="thumb">
+            <svg viewBox="0 0 640 400" role="img" aria-label="木工教室里成年学员在灯下打磨木勺的纪录片封面">
+              <rect width="640" height="400" fill="#f7e6cc"/>
+              <rect y="280" width="640" height="120" fill="#d9b48a"/>
+              <rect y="300" width="640" height="10" fill="#c39a6b"/>
+              <g>
+                <ellipse cx="320" cy="300" rx="120" ry="18" fill="#b98c5e" opacity=".5"/>
+                <rect x="250" y="200" width="140" height="96" rx="10" fill="#8a5a2b"/>
+                <rect x="266" y="216" width="108" height="64" rx="6" fill="#f7e6cc"/>
+                <path d="M290 250 q30 -30 60 0" fill="none" stroke="#c96a14" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="320" cy="238" r="12" fill="#e8892d"/>
+              </g>
+              <g stroke="#a97b4b" stroke-width="4" opacity=".7">
+                <path d="M80 260 l30 -22 l30 22"/>
+                <path d="M500 250 l26 -20 l26 20"/>
+              </g>
+              <circle cx="560" cy="80" r="46" fill="#f4a259" opacity=".55"/>
+              <text x="40" y="60" font-size="22" fill="#8a5a2b" font-family="sans-serif">EP.48</text>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">原创纪录片</span><span class="tag">手作DIY</span><span class="tag">成年人夜校</span></div>
+            <h3>《木勺的第十八次打磨》：一位财务主管的夜校手作课</h3>
+            <p class="sum">在成年人夜校的木工教室里，四十岁的财务主管用八周时间打磨一把木勺。她说手作让她重新理解“慢下来”这件事，也理解了自己。</p>
+            <div class="meta">
+              <span>创作者：柏舟</span><span class="dot"></span>
+              <span>播放 8.6 万</span><span class="dot"></span>
+              <span>收藏 3,204</span>
+            </div>
+            <div class="acts" data-actions>
+              <button class="like-btn" data-count="862">♥ 点赞 <span>862</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="comment-btn">查看评论</button>
+              <button class="share-btn" data-title="木勺的第十八次打磨">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="focus-list">
+          <article class="focus-item">
+            <div class="no">01</div>
+            <div>
+              <h3>《下班以后，我重新学起了数学》</h3>
+              <p>夜校数学小组的六节课堂记录，成年学习者如何与公式和解。</p>
+              <div class="meta"><span>林间</span><span class="dot"></span><span>播放 5.2 万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="no">02</div>
+            <div>
+              <h3>《一间教室里的三十种职业》</h3>
+              <p>护士、程序员、外卖站长、退休教师，坐在同一排课桌前。</p>
+              <div class="meta"><span>南岸工作室</span><span class="dot"></span><span>播放 7.1 万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="no">03</div>
+            <div>
+              <h3>《夜校老师的备课本》</h3>
+              <p>志愿者教师如何为成年人设计一节不尴不尬的入门课。</p>
+              <div class="meta"><span>半勺盐</span><span class="dot"></span><span>播放 4.4 万</span></div>
+            </div>
+          </article>
+          <article class="focus-item">
+            <div class="no">04</div>
+            <div>
+              <h3>《成年人夜校的报名夜》</h3>
+              <p>一个晚上，三百个人在手机前等一个学习名额。</p>
+              <div class="meta"><span>兔子爱吃窝官方</span><span class="dot"></span><span>播放 9.3 万</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="grid-3" style="margin-top:26px;">
+        <article class="card">
+          <div class="thumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="夜校写作课上摊开的笔记本与暖色台灯">
+              <rect width="480" height="270" fill="#fdf1de"/>
+              <rect x="60" y="90" width="280" height="150" rx="8" fill="#fffdf9" stroke="#e0c9a8"/>
+              <g stroke="#d8bf9c" stroke-width="3">
+                <path d="M90 120 h220"/><path d="M90 145 h220"/><path d="M90 170 h170"/><path d="M90 195 h200"/>
+              </g>
+              <circle cx="360" cy="90" r="42" fill="#f4a259" opacity=".8"/>
+              <path d="M360 120 v70" stroke="#8a5a2b" stroke-width="6"/>
+              <rect x="338" y="190" width="44" height="10" rx="5" fill="#8a5a2b"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">经验分享</span></div>
+            <h3>《写不出来的时候，就先写三行》</h3>
+            <p class="sum">夜校写作课的第三讲：把表达的门槛降到最低，成年人需要的是允许自己写得笨拙。</p>
+            <div class="acts" data-actions>
+              <button class="like-btn" data-count="412">♥ 点赞 <span>412</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="成年人在社区厨房学习烘焙，桌面有面团与烤箱灯光">
+              <rect width="480" height="270" fill="#f9e6c8"/>
+              <rect y="190" width="480" height="80" fill="#e3c49c"/>
+              <ellipse cx="170" cy="195" rx="70" ry="16" fill="#f2ddc0"/>
+              <path d="M120 180 q50 -55 100 0 z" fill="#e8892d"/>
+              <circle cx="170" cy="160" r="9" fill="#fff8ee"/>
+              <rect x="290" y="90" width="130" height="100" rx="8" fill="#5c4033"/>
+              <rect x="302" y="102" width="106" height="76" rx="4" fill="#ffcf8a"/>
+              <circle cx="355" cy="140" r="20" fill="#f4a259"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">美食烹饪</span></div>
+            <h3>《烤箱亮起来的那十分钟》</h3>
+            <p class="sum">社区厨房夜校班，成年人用一次发酵失败换来了对耐心的理解。</p>
+            <div class="acts" data-actions>
+              <button class="like-btn" data-count="356">♥ 点赞 <span>356</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <svg viewBox="0 0 480 270" role="img" aria-label="城市夜晚的公交站台，成年人提着书包等待夜校下课后的末班车">
+              <rect width="480" height="270" fill="#2f2539"/>
+              <rect y="200" width="480" height="70" fill="#3d3048"/>
+              <rect x="40" y="110" width="120" height="90" rx="6" fill="#43344f"/>
+              <rect x="56" y="126" width="36" height="30" fill="#ffd79a" opacity=".85"/>
+              <rect x="104" y="126" width="36" height="30" fill="#ffd79a" opacity=".55"/>
+              <path d="M240 84 v116" stroke="#6b5544" stroke-width="6"/>
+              <circle cx="240" cy="76" r="14" fill="#f4a259"/>
+              <g fill="#5a4763">
+                <rect x="330" y="140" width="90" height="60" rx="8"/>
+              </g>
+              <circle cx="416" cy="60" r="26" fill="#ffe9c2" opacity=".75"/>
+            </svg>
+          </div>
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">城市探索</span></div>
+            <h3>《末班车上的夜校同学》</h3>
+            <p class="sum">下课之后，城市把成年人送回各自的生活。我们在车上聊了聊为什么来上课。</p>
+            <div class="acts" data-actions>
+              <button class="like-btn" data-count="588">♥ 点赞 <span>588</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="grid-2" style="margin-top:26px;">
+        <article class="card">
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">深度测评</span><span class="tag">成年人夜校</span></div>
+            <h3>《成年人夜校的十二种课程，我们逐个上了一轮》</h3>
+            <p class="sum">从书法、陶艺到基础编程，编辑部用三个月时间给出了一份不夸张的课程测评，包含时间成本、上手难度与真实体验。</p>
+            <div class="meta"><span>编辑部 · 何枝</span><span class="dot"></span><span>播放 6.4 万</span><span class="dot"></span><span>收藏 4,120</span></div>
+            <div class="acts" data-actions>
+              <button class="like-btn" data-count="703">♥ 点赞 <span>703</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="comment-btn">查看评论</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <div class="tagrow"><span class="tag">人物访谈</span><span class="tag">创作幕后</span></div>
+            <h3>《拍夜校纪录片的人，自己也在夜校补课》</h3>
+            <p class="sum">导演阿禾谈《夜校十二小时》的拍摄方法：如何在不打扰课堂的情况下，记录陌生人最放松的专注状态。</p>
+            <div class="meta"><span>阿禾</span><span class="dot"></span><span>播放 3.9 万</span><span class="dot"></span><span>收藏 2,208</span></div>
+            <div class="acts" data-actions>
+              <button class="like-btn" data-count="455">♥ 点赞 <span>455</span></button>
+              <button class="fav-btn">☆ 收藏</button>
+              <button class="comment-btn">查看评论</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- S4 专题企划 -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Series</div>
+          <h2>成年人夜校专题企划</h2>
+          <p>以季度为单位的长期内容企划，围绕成年人再学习的真实处境展开。</p>
+        </div>
+        <div class="line"></div>
+      </div>
+      <div class="grid-3">
+        <article class="topic">
+          <span class="status">更新中 · 第 3 期</span>
+          <h3>专题一｜下班后的两小时</h3>
+          <p>我们跟随六位成年人，记录他们从公司打卡到走进教室的两小时，时间如何被挤出来、又如何被重新使用。</p>
+          <ul>
+            <li>第 1 期：通勤路上的单词卡</li>
+            <li>第 2 期：加班之后还是去上课</li>
+            <li>第 3 期：周末补课的人</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status ing">筹备中 · 即将上线</span>
+          <h3>专题二｜重新当一次学生</h3>
+          <p>成年人夜校里最珍贵的不是技能，而是重新允许自己被教会。我们收集了五十个“第一次举手”的瞬间。</p>
+          <ul>
+            <li>第一次在课堂上问问题</li>
+            <li>第一次交作业给老师</li>
+            <li>第一次被同学记住名字</li>
+          </ul>
+        </article>
+        <article class="topic">
+          <span class="status">已完结 · 全 5 期</span>
+          <h3>专题三｜一间教室的四季</h3>
+          <p>从立春到冬至，固定机位记录同一间夜校教室的光线、桌椅和人，探讨成年人夜校持续运营背后的细节。</p>
+          <ul>
+            <li>春：新学员的自我介绍</li>
+            <li>夏：风扇声盖过了讲课</li>
+            <li>冬：最后一场结课合影</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文索引 -->
+  <section>
+    <div class="wrap">
+      <div class="mag">
+        <div class="cover">
+          <svg viewBox="0 0 420 525" role="img" aria-label="夜校课程表与课程笔记本叠放的杂志封面插画">
+            <rect width="420" height="525" fill="#f2d7b3"/>
+            <rect x="50" y="90" width="320" height="360" rx="16" fill="#fffdf9" stroke="#d9b48a" stroke-width="3"/>
+            <rect x="50" y="90" width="320" height="66" rx="16" fill="#e8892d"/>
+            <rect x="50" y="140" width="320" height="16" fill="#e8892d"/>
+            <text x="76" y="132" font-size="24" fill="#fff8ee" font-family="sans-serif">NIGHT SCHOOL</text>
+            <g fill="#c96a14">
+              <circle cx="96" cy="210" r="10"/>
+              <circle cx="96" cy="270" r="10"/>
+              <circle cx="96" cy="330" r="10"/>
+              <circle cx="96" cy="390" r="10"/>
+            </g>
+            <g fill="#b99a76">
+              <rect x="124" y="200" width="190" height="12" rx="6"/>
+              <rect x="124" y="260" width="160" height="12" rx="6"/>
+              <rect x="124" y="320" width="204" height="12" rx="6"/>
+              <rect x="124" y="380" width="142" height="12" rx="6"/>
+            </g>
+            <path d="M40 470 l40 -26 l40 26" fill="none" stroke="#8a5a2b" stroke-width="6"/>
+            <path d="M300 470 l36 -26 l36 26" fill="none" stroke="#8a5a2b" stroke-width="6"/>
+          </svg>
+        </div>
+        <div class="mag-body">
+          <h3>一本关于成年人夜校的现场笔记</h3>
+          <p>我们把散落在各个城市的夜校课堂整理成了一份索引。这里没有宏大的成功学，只有成年人重新坐进教室时的具体动作：摊开本子、拧开笔帽、把手机调成静音。</p>
+          <ul class="mag-list">
+            <li><b>夜校课程表里被划掉的那些课</b><span>图文 · 12 分钟</span></li>
+            <li><b>成年人为什么需要一间教室</b><span>长文 · 18 分钟</span></li>
+            <li><b>从第一节到最后一节：夜校学员跟踪记</b><span>影像 · 24 分钟</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S5 创作者 -->
+  <section id="authors">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Creators</div>
+          <h2>成年人夜校创作者名录</h2>
+          <p>他们是夜校的记录者、参与者，也是长期陪伴内容的实践者。</p>
+        </div>
+        <div class="line"></div>
+        <a class="more" href="#contact">申请成为创作者 →</a>
+      </div>
+      <div class="authors">
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 80 80" role="img" aria-label="创作者柏舟的简笔头像，深色短发与橙色背景">
+              <rect width="80" height="80" fill="#f4a259"/>
+              <circle cx="40" cy="34" r="16" fill="#fff3dd"/>
+              <path d="M16 80 q24 -30 48 0" fill="#fff3dd"/>
+              <path d="M26 26 q14 -14 28 0" fill="#5c4033"/>
+            </svg>
+          </div>
+          <div>
+            <h3>柏舟</h3>
+            <div class="field">擅长：手作DIY · 创作幕后</div>
+            <p>在夜校手作班泡了两年，拍过木工、陶艺和布艺课。坚持用安静的长镜头记录成年人笨拙又认真的手，认为过程比成品更好看。</p>
+            <div class="num"><span>作品 62</span><span>粉丝 4.8 万</span></div>
+            <a class="link author-link" href="#" data-name="柏舟" data-desc="夜校手作课长期记录者，代表系列《一把木勺的十八次打磨》。">查看档案</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 80 80" role="img" aria-label="创作者林间的简笔头像，圆框眼镜与绿色背景">
+              <rect width="80" height="80" fill="#9bbf8f"/>
+              <circle cx="40" cy="34" r="16" fill="#fffdf9"/>
+              <path d="M16 80 q24 -30 48 0" fill="#fffdf9"/>
+              <circle cx="34" cy="34" r="5" fill="none" stroke="#3b2a1c" stroke-width="2"/>
+              <circle cx="46" cy="34" r="5" fill="none" stroke="#3b2a1c" stroke-width="2"/>
+            </svg>
+          </div>
+          <div>
+            <h3>林间</h3>
+            <div class="field">擅长：经验分享 · 知识科普</div>
+            <p>前中学教师，现在做成年学习者访谈。擅长把课程内容拆成可复制的方法，视频节奏慢但信息密度高，被观众称为“夜校说明书”。</p>
+            <div class="num"><span>作品 48</span><span>粉丝 3.6 万</span></div>
+            <a class="link author-link" href="#" data-name="林间" data-desc="教育背景出身，专注成年人学习方法与夜校课程拆解。">查看档案</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 80 80" role="img" aria-label="创作者南岸工作室的简笔头像，相机轮廓与蓝色背景">
+              <rect width="80" height="80" fill="#8aa9c7"/>
+              <rect x="18" y="28" width="44" height="30" rx="6" fill="#fffdf9"/>
+              <circle cx="40" cy="43" r="9" fill="#8aa9c7"/>
+              <rect x="30" y="22" width="20" height="8" rx="3" fill="#fffdf9"/>
+            </svg>
+          </div>
+          <div>
+            <h3>南岸工作室</h3>
+            <div class="field">擅长：城市探索 · 人物访谈</div>
+            <p>三人小型纪录片团队，拍摄城市夜间的学习空间。他们的选题多是“一间教室里的三十种职业”这类群像，擅长在嘈杂里找到安静的人物。</p>
+            <div class="num"><span>作品 35</span><span>粉丝 5.4 万</span></div>
+            <a class="link author-link" href="#" data-name="南岸工作室" data-desc="城市夜校群像纪录片团队，代表作《一间教室里的三十种职业》。">查看档案</a>
+          </div>
+        </article>
+        <article class="author">
+          <div class="avatar">
+            <svg viewBox="0 0 80 80" role="img" aria-label="创作者半勺盐的简笔头像，围裙与面粉色背景">
+              <rect width="80" height="80" fill="#e0b48a"/>
+              <circle cx="40" cy="32" r="15" fill="#fff3dd"/>
+              <path d="M16 80 q24 -28 48 0" fill="#fff3dd"/>
+              <path d="M28 50 h24 v22 h-24 z" fill="#e8892d"/>
+            </svg>
+          </div>
+          <div>
+            <h3>半勺盐</h3>
+            <div class="field">擅长：美食烹饪 · 治愈影像</div>
+            <p>社区厨房夜校班的常驻记录者，相信“做饭是最小的重建秩序”。视频里常有失败的面团和真实的叹气，也有烤箱亮起来的那十分钟。</p>
+            <div class="num"><span>作品 71</span><span>粉丝 6.1 万</span></div>
+            <a class="link author-link" href="#" data-name="半勺盐" data-desc="社区厨房夜校记录者，专注成年人烹饪学习与治愈影像。">查看档案</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 / 关键词解析 -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Brand Story</div>
+          <h2>关于“成年人夜校”的深度解析</h2>
+          <p>为什么一个视频品牌会长期记录成年人再学习？这是兔子爱吃窝的企业背景与内容理念。</p>
+        </div>
+        <div class="line"></div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--line);border-radius:24px;padding:30px;">
+        <h3>一、成年人夜校不是“补课”，而是一种生活的再分配</h3>
+        <p>在很多年以前，夜校意味着学历补偿；在今天，成年人夜校更像是一种主动的时间再分配。白天的时间被工作、家庭、通勤切碎，晚上的两个小时成了少数可以由自己支配的完整时段。兔子爱吃窝从创立之初就关注这件事：成年人走进教室，不是为了拿一个更漂亮的简历，而是想在生活里给自己留一个位置。品牌官网上的大量原创视频，都来自这样的具体时刻——有人下班后穿着工装来上陶艺课，有人在教室角落小声背单词，有人把孩子的作业带到课堂间隙完成。这些画面没有戏剧冲突，却构成了城市里最稳定的一股成长力量。</p>
+        <h3>二、视频品牌为什么选择“夜校”作为长期命题</h3>
+        <p>作为一家以原创影像为核心的视频品牌，我们判断一个题材是否值得长期投入，看三点：是否有真实的人物、是否有可持续的场景、是否能在时间里变化。成年人夜校恰好三点齐备。教室是固定的，学员是流动的；课程是标准的，学习过程却充满意外。更关键的是，它具备极强的社区属性——同一个班的人会互相借笔记、会约着复习、会在结课时交换联系方式。平台因此把“内容生态”放在重要位置：不只发布精品内容，也鼓励创作者上传自己的夜校记录，用真实、温暖的影像补充那些无法被专业团队覆盖的角落。我们坚持正版、高清、专业的基本标准，同时对“不够完美但足够真诚”的作品保持包容。</p>
+        <h3>三、从内容到社区：成年人夜校品牌的持续运营方式</h3>
+        <p>持续运营是这类内容最难的部分。兔子爱吃窝的做法是把一年拆成四个季度，每个季度确定一个专题方向，例如“下班后的两小时”“重新当一次学生”“一间教室的四季”，再围绕专题开放投稿与共创。品牌官网会同步更新专题进度、创作者名录与学员反馈，让观众知道内容不是一次性投放，而是有节奏地生长。我们也会与企业、社区文化空间合作，把线上内容延伸到线下课堂，让“成年人夜校”从屏幕里的关键词变成可参与的真实活动。这种线上线下结合的方式，让平台在垂直领域内积累了相对稳定的口碑，也让更多第一次接触的人愿意相信：这里值得信赖的不是口号，而是持续运营留下的痕迹。</p>
+        <h3>四、用户至上与品质坚持：我们如何筛选每一条内容</h3>
+        <p>内容越多，越需要标准。平台对上传内容有三条基础要求：第一，人物真实、场景真实，不摆拍“努力瞬间”；第二，课程信息可核实，避免误导想报名的人；第三，尊重每一位学员的隐私与意愿。我们相信用户至上的前提是尊重用户的时间与判断力，因此不制造焦虑，不用夸张标题。对于创作者，我们提供脚本思路、拍摄建议与剪辑反馈；对于观众，我们保留完整的评论与反馈通道。成年人夜校这个关键词，最终指向的不是某一门课程，而是一种被看见的成长方式。兔子爱吃窝希望用专业的内容生态与长期的陪伴，让更多成年人在下班之后，仍愿意为自己点亮一盏灯。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- S6 数据榜单 -->
+  <section id="board">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Ranking</div>
+          <h2>成年人夜校口碑榜与热度榜</h2>
+          <p>基于站内播放、收藏与评论综合整理，每月更新一次。</p>
+        </div>
+        <div class="line"></div>
+      </div>
+      <div class="board">
+        <div class="board-col">
+          <h3>本月热度榜</h3>
+          <ol>
+            <li><span>夜校报名夜实录</span><em>9.3 万</em></li>
+            <li><span>木勺的第十八次打磨</span><em>8.6 万</em></li>
+            <li><span>一间教室里的三十种职业</span><em>7.1 万</em></li>
+            <li><span>末班车上的夜校同学</span><em>5.8 万</em></li>
+            <li><span>下班以后重新学数学</span><em>5.2 万</em></li>
+          </ol>
+        </div>
+        <div class="board-col">
+          <h3>新人创作者榜</h3>
+          <ol>
+            <li><span>纸上电台</span><em>夜校写作</em></li>
+            <li><span>老周学画</span><em>素描基础</em></li>
+            <li><span>八点半的琴房</span><em>成人钢琴</em></li>
+            <li><span>小满与布</span><em>布艺手作</em></li>
+            <li><span>夜航笔记</span><em>城市观察</em></li>
+          </ol>
+        </div>
+        <div class="board-col">
+          <h3>口碑推荐榜</h3>
+          <ol>
+            <li><span>夜校老师的备课本</span><em>推荐 96%</em></li>
+            <li><span>成年人夜校十二种课程测评</span><em>推荐 94%</em></li>
+            <li><span>烤箱亮起来的那十分钟</span><em>推荐 93%</em></li>
+            <li><span>写不出来的时候先写三行</span><em>推荐 92%</em></li>
+            <li><span>一间教室的四季</span><em>推荐 91%</em></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户评价 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Voices</div>
+          <h2>来自夜校学员与观众的真实评价</h2>
+          <p>不同城市、不同职业，对成年人夜校这个关键词各自的理解。</p>
+        </div>
+        <div class="line"></div>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="c-avatar">
+            <svg viewBox="0 0 40 40" role="img" aria-label="评价用户阿箴的圆形头像，浅橙色背景"><rect width="40" height="40" fill="#f4a259"/><circle cx="20" cy="16" r="8" fill="#fff3dd"/><path d="M6 40 q14 -16 28 0" fill="#fff3dd"/></svg>
+          </div>
+          <div class="c-body"><b>阿箴</b>看完《末班车上的夜校同学》直接破防，我也是那个每周三晚上提着电脑包去上课的人。<span>来自杭州 · 3 小时前</span></div>
+        </div>
+        <div class="comment">
+          <div class="c-avatar">
+            <svg viewBox="0 0 40 40" role="img" aria-label="评价用户老周的圆形头像，绿色背景"><rect width="40" height="40" fill="#9bbf8f"/><circle cx="20" cy="16" r="8" fill="#fffdf9"/><path d="M6 40 q14 -16 28 0" fill="#fffdf9"/></svg>
+          </div>
+          <div class="c-body"><b>老周学画</b>这个网页做得挺舒服，分类清楚，投稿入口也找得到。我上周上传的国画基础课记录已经过审了。<span>来自西安 · 昨天</span></div>
+        </div>
+        <div class="comment">
+          <div class="c-avatar">
+            <svg viewBox="0 0 40 40" role="img" aria-label="评价用户叶子的圆形头像，浅紫色背景"><rect width="40" height="40" fill="#b7a6cc"/><circle cx="20" cy="16" r="8" fill="#fffdf9"/><path d="M6 40 q14 -16 28 0" fill="#fffdf9"/></svg>
+          </div>
+          <div class="c-body"><b>叶子</b>课程测评那期帮我避开了两个坑，也报了推荐的那个陶艺班。就是希望能多更新一点便宜的入门课。<span>来自成都 · 2 天前</span></div>
+        </div>
+        <div class="comment">
+          <div class="c-avatar">
+            <svg viewBox="0 0 40 40" role="img" aria-label="评价用户K先生的圆形头像，蓝色背景"><rect width="40" height="40" fill="#8aa9c7"/><circle cx="20" cy="16" r="8" fill="#fff3dd"/><path d="M6 40 q14 -16 28 0" fill="#fff3dd"/></svg>
+          </div>
+          <div class="c-body"><b>K先生</b>作为企业合作方想说一句，线下夜校的落地比想象中难，这个团队的执行力是真的可以。<span>来自深圳 · 3 天前</span></div>
+        </div>
+        <div class="comment">
+          <div class="c-avatar">
+            <svg viewBox="0 0 40 40" role="img" aria-label="评价用户小满与布的圆形头像，米色背景"><rect width="40" height="40" fill="#e0b48a"/><circle cx="20" cy="16" r="8" fill="#fffdf9"/><path d="M6 40 q14 -16 28 0" fill="#fffdf9"/></svg>
+          </div>
+          <div class="c-body"><b>小满与布</b>希望夜校专题能多拍一点小城市的课堂，我们这边的成人班也很有意思，只是没人拍。<span>来自洛阳 · 4 天前</span></div>
+        </div>
+        <div class="comment">
+          <div class="c-avatar">
+            <svg viewBox="0 0 40 40" role="img" aria-label="评价用户夜航笔记的圆形头像，深灰色背景"><rect width="40" height="40" fill="#5c5a63"/><circle cx="20" cy="16" r="8" fill="#fff3dd"/><path d="M6 40 q14 -16 28 0" fill="#fff3dd"/></svg>
+          </div>
+          <div class="c-body"><b>夜航笔记</b>页面加载很快，图文索引那块做得好，适合我这种不想看视频只想看文字的人。<span>来自上海 · 5 天前</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- S7 辅助区 -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">FAQ</div>
+          <h2>成年人夜校常见问题</h2>
+          <p>关于课程、投稿、内容授权与企业合作，这里是最常被问到的问题。</p>
+        </div>
+        <div class="line"></div>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>兔子爱吃窝是官方夜校机构吗？</summary>
+          <p>我们是专注成年人夜校题材的原创视频品牌与内容平台，官网会整理合作夜校课程信息，并提供创作者投稿与内容发布服务，不直接发放学历证书。</p>
+        </details>
+        <details>
+          <summary>如何报名页面中提到的夜校课程？</summary>
+          <p>在专题或视频条目中会标注合作机构与报名状态，部分课程可通过页面底部的联系入口咨询。建议先确认开课时间、地点与费用，再决定是否报名。</p>
+        </details>
+        <details>
+          <summary>普通观众可以投稿自己的夜校记录吗？</summary>
+          <p>可以。我们欢迎真实的成年人学习记录，手机拍摄即可。页面底部提供投稿入口，说明拍摄主题与素材情况，编辑部会在五个工作日内回复。</p>
+        </details>
+        <details>
+          <summary>平台上内容是否为正版高清？</summary>
+          <p>站内专业制作内容均为原创或已获授权，标注高清版本可在线观看；用户投稿内容需承诺自有版权，若涉及他人肖像与课堂画面，需提供同意说明。</p>
+        </details>
+        <details>
+          <summary>企业与社区空间如何与品牌合作？</summary>
+          <p>我们开放联合专题、线下夜校共建与内容共创三种合作方式。企业可提供场地或课程资源，平台负责内容策划与拍摄，具体可在联系表单中说明需求。</p>
+        </details>
+        <details>
+          <summary>夜校专题多久更新一次？</summary>
+          <p>季度专题一般每两到三周更新一期，年度重点专题会提前在公告条与动态区公布。更新进度可在专题卡片的状态标记中查看。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业动态与伙伴 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">News</div>
+          <h2>企业动态与内容更新日志</h2>
+          <p>官方发布、品牌故事与近期内容计划。</p>
+        </div>
+        <div class="line"></div>
+      </div>
+      <div class="grid-2">
+        <div class="card" style="padding:6px 22px;">
+          <ul class="news">
+            <li>
+              <div class="date">2026.11.28</div>
+              <div><h3>夜校专题《下班后的两小时》第三期上线</h3><p>本期记录三位学员如何在加班与上课之间安排时间，并附课程时间管理清单。</p></div>
+            </li>
+            <li>
+              <div class="date">2026.11.16</div>
+              <div><h3>秋季课程报名通道开放</h3><p>联合六家社区文化空间，开放书法、陶艺、写作与基础编程四类课程名额。</p></div>
+            </li>
+            <li>
+              <div class="date">2026.11.02</div>
+              <div><h3>创作者投稿规则更新</h3><p>新增课堂隐私与肖像授权说明，简化投稿流程，审核周期缩短至五个工作日。</p></div>
+            </li>
+          </ul>
+        </div>
+        <div>
+          <div class="card" style="padding:22px;margin-bottom:18px;">
+            <div class="tagrow"><span class="tag">品牌理念</span></div>
+            <h3 style="margin-top:0;">让学习重新成为一件可以分享的事</h3>
+            <p class="sum">我们相信内容生态的价值不只在于观看量，更在于能不能让一个人走进教室。品牌故事从一间普通的夜校教室开始，如今仍在持续运营。</p>
+            <a class="btn btn-ghost" href="#contact" style="font-size:14px;padding:8px 18px;">参与共创</a>
+          </div>
+          <div class="partners">
+            <div class="partner"><b>南岸文化空间</b>场地合作</div>
+            <div class="partner"><b>半坡书店</b>联合专题</div>
+            <div class="partner"><b>城市夜学计划</b>内容共创</div>
+            <div class="partner"><b>拾光影像</b>拍摄支持</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 联系投稿 -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact">
+        <div>
+          <h2>联系与投稿</h2>
+          <p>如果你也在成年人夜校里学习、拍摄或教学，欢迎把故事交给我们。平台愿意为真实的内容留出位置，也愿意为第一次投稿的人提供剪辑与标题建议。</p>
+          <ul>
+            <li><b>投稿邮箱：</b>night@tuzi-night.example</li>
+            <li><b>合作咨询：</b>合作邮箱同投递，标题请注明“合作”</li>
+            <li><b>工作时间：</b>周一至周五 10:00–18:00</li>
+            <li><b>社区公约：</b>尊重课堂、尊重隐私、不制造焦虑</li>
+          </ul>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <input type="text" id="cName" placeholder="你的称呼" aria-label="你的称呼" required>
+          <input type="email" id="cMail" placeholder="联系邮箱" aria-label="联系邮箱" required>
+          <textarea id="cMsg" placeholder="简单说说你想投稿或合作的夜校故事（不少于 20 字）" aria-label="投稿内容" required></textarea>
+          <button class="btn btn-primary" type="submit">提交投稿意向</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <b>兔子爱吃窝</b>
+        <p>成年人夜校原创视频品牌官方网站。我们记录下班后的学习现场，搭建值得信赖的内容生态，与创作者一同持续运营。</p>
+        <p style="margin-top:10px;">官方网站 · 原创正版 · 高清呈现</p>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#videos">原创内容</a></li>
+          <li><a href="#topics">专题企划</a></li>
+          <li><a href="#board">口碑榜单</a></li>
+          <li><a href="#authors">创作者名录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#brand">品牌故事</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#contact">企业合作</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注</h4>
+        <ul>
+          <li>微信公众号：兔子爱吃窝</li>
+          <li>视频号：兔子爱吃窝夜校</li>
+          <li>小红书：兔子爱吃窝</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 兔子爱吃窝 版权所有 · 成年人夜校内容平台</span>
+      <span>备案号：示例备案 000000000 号 · 持续运营中</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航 ---------- */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  if (burger && mainNav) {
+    burger.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.textContent = open ? '×' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A') {
+        mainNav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent = '☰';
+      }
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2600);
+  }
+
+  /* ---------- 弹窗 ---------- */
+  var mask = document.getElementById('modalMask');
+  var mTitle = document.getElementById('modalTitle');
+  var mBody = document.getElementById('modalBody');
+  var mClose = document.getElementById('modalClose');
+  function openModal(title, html){
+    mTitle.textContent = title;
+    mBody.innerHTML = html;
+    mask.classList.add('show');
+    mClose.focus();
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+  }
+  mClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if (e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+
+  /* ---------- 搜索反馈 ---------- */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var feedback = document.createElement('div');
+  feedback.className = 'search-feedback';
+  searchForm.parentNode.insertBefore(feedback, searchForm.nextSibling);
+
+  var searchData = [
+    { keys:['木勺','手作','木工','打磨'], tip:'《木勺的第十八次打磨》——成年人夜校手作课原创纪录片' },
+    { keys:['数学','公式','重新学'], tip:'《下班以后，我重新学起了数学》——夜校数学小组实录' },
+    { keys:['报名','课程','选课'], tip:'秋季课程报名通道已开放，可查看专题企划中的状态标记' },
+    { keys:['投稿','上传','创作者'], tip:'投稿入口在页面底部“联系与投稿”，审核周期五个工作日' },
+    { keys:['作者','柏舟','林间','半勺盐','南岸'], tip:'浏览器页面中的创作者名录，支持查看作者档案' },
+    { keys:['评价','评论','口碑'], tip:'用户评价与企业动态板块可查看近期夜校学员反馈' },
+    { keys:['专题','下班后的两小时'], tip:'专题《下班后的两小时》已更新至第三期' }
+  ];
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var q = searchInput.value.trim();
+    if (!q) {
+      feedback.textContent = '请输入想搜索的关键词，例如：手作、报名、创作者。';
+      feedback.classList.add('show');
+      return;
+    }
+    var hit = null;
+    for (var i = 0; i < searchData.length; i++) {
+      var item = searchData[i];
+      for (var j = 0; j < item.keys.length; j++) {
+        if (q.indexOf(item.keys[j]) > -1 || item.keys[j].indexOf(q) > -1) { hit = item; break; }
+      }
+      if (hit) break;
+    }
+    if (hit) {
+      feedback.textContent = '找到相关结果：' + hit.tip;
+    } else {
+      feedback.textContent = '暂未找到“' + q + '”的直接匹配。可以试试：木工、数学、报名、专题、评价。';
+    }
+    feedback.classList.add('show');
+  });
+
+  /* ---------- 卡片交互：点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count') || '0', 10);
+      var on = btn.classList.toggle('on');
+      var n = on ? base + 1 : base;
+      if (span) span.textContent = n;
+      showToast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- 评论按钮 ---------- */
+  document.querySelectorAll('.comment-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      openModal('最新评论摘录',
+        '<p>“看完这一期，我决定下周去试试夜校的陶艺课。”</p>' +
+        '<p>“镜头很安静，但能感觉到成年人坐在教室里的那种认真。”</p>' +
+        '<p>“希望多拍一些三四线城市的夜校课堂，我们也有故事。”</p>' +
+        '<p style="color:#8a6f57;font-size:13px;">评论弹窗为前端演示，正式功能由站内账号系统提供。</p>');
+    });
+  });
+
+  /* ---------- 分享 ---------- */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '兔子爱吃窝 · 成年人夜校';
+      openModal('分享这条内容',
+        '<p>' + title + '</p>' +
+        '<div class="share-row">' +
+          '<button data-share="wechat">微信</button>' +
+          '<button data-share="weibo">微博</button>' +
+          '<button data-share="qq">QQ</button>' +
+          '<button data-share="copy">复制链接</button>' +
+        '</div>' +
+        '<p style="margin-top:14px;font-size:12.5px;color:#8a6f57;">分享功能为前端提示，实际发布请使用对应平台客户端。</p>');
+    });
+  });
+
+  mBody.addEventListener('click', function(e){
+    var t = e.target;
+    if (!t.getAttribute || !t.getAttribute('data-share')) return;
+    var type = t.getAttribute('data-share');
+    if (type === 'copy') {
+      var url = window.location.origin + window.location.pathname;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制');
+          closeModal();
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+    } else {
+      var names = { wechat:'微信', weibo:'微博', qq:'QQ' };
+      showToast('已生成分享提示：请打开' + (names[type] || '对应平台') + '粘贴内容');
+      closeModal();
+    }
+  });
+
+  /* ---------- 作者档案 ---------- */
+  document.querySelectorAll('.author-link').forEach(function(link){
+    link.addEventListener('click', function(e){
+      e.preventDefault();
+      var name = link.getAttribute('data-name') || '创作者';
+      var desc = link.getAttribute('data-desc') || '';
+      openModal(name + ' · 创作者档案',
+        '<p>' + desc + '</p>' +
+        '<p>长期关注成年人夜校与再学习议题，参与平台专题共创，作品以真实记录为主。</p>' +
+        '<p style="font-size:12.5px;color:#8a6f57;">档案弹窗为前端展示，完整主页可在创作者中心查看。</p>');
+    });
+  });
+
+  /* ---------- 投稿表单 ---------- */
+  var contactForm = document.getElementById('contactForm');
+  contactForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var mail = document.getElementById('cMail').value.trim();
+    var msg = document.getElementById('cMsg').value.trim();
+    if (!name || !mail || !msg) {
+      showToast('请完整填写称呼、邮箱与投稿内容');
+      return;
+    }
+    if (msg.length < 20) {
+      showToast('投稿内容请不少于 20 字，方便我们了解你的故事');
+      return;
+    }
+    showToast('投稿意向已提交，我们会在五个工作日内回复');
+    contactForm.reset();
+  });
+
+  /* ---------- FAQ 展开互斥（可选体验） ---------- */
+  var detailsList = document.querySelectorAll('.faq details');
+  detailsList.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if (d.open) {
+        detailsList.forEach(function(other){
+          if (other !== d) other.open = false;
+        });
+      }
+    });
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 600) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* ---------- 滚动显现 ---------- */
+  var revealEls = document.querySelectorAll('section, .card, .author, .topic');
+  revealEls.forEach(function(el){ el.classList.add('reveal-on-scroll'); });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+})();
+</script>
+</body>
+                </html>
